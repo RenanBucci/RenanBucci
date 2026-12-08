@@ -14,4 +14,4 @@ Desenvolvo projetos para web e desktop, explorando interfaces, automação e fer
 
 `React` · `TypeScript` · `JavaScript` · `Rust` · `Tauri` · `Java` · `HTML` · `CSS`
 
-Explore meus [repositórios](https://github.com/RenanBucci?tab=repositories) para conhecer mais projetos e acompanhar sua evolução.
+Explore meus [repositórios](https://github.com/RenanBucci?tab=repositories) para conhecer mais dos meus projetos.
