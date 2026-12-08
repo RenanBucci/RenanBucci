@@ -4,6 +4,8 @@ Desenvolvo projetos para web e desktop, explorando interfaces, automação e fer
 
 ## Projetos em destaque
 
+🤖 **[MASA — demonstração pública](https://github.com/RenanBucci/masa-demo)** — chat demonstrativo que mostra frontend, backend e etapas simuladas de agentes para atendimento.
+
 🎮 **[Elden Ring Save Editor](https://github.com/RenanBucci/elden-ring-save-editor)** — editor de saves offline para Windows, em versão pública de prévia. Desenvolvido com React, Tauri e Rust, com recursos de backup e testes documentados.
 
 ✉️ **[Hypermail Responsive Creator](https://github.com/RenanBucci/hypermail-responsive-creator)** — projeto web com React, TypeScript, Vite e Tailwind CSS.
