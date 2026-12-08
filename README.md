@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou Renan 👋
 
-<!--
-**RenanBucci/RenanBucci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvo projetos para web e desktop, explorando interfaces, automação e ferramentas para resolver problemas reais.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎮 **[Elden Ring Save Editor](https://github.com/RenanBucci/elden-ring-save-editor)** — editor de saves offline para Windows, em versão pública de prévia. Desenvolvido com React, Tauri e Rust, com recursos de backup e testes documentados.
+
+✉️ **[Hypermail Responsive Creator](https://github.com/RenanBucci/hypermail-responsive-creator)** — projeto web com React, TypeScript, Vite e Tailwind CSS.
+
+🧩 **[Mind Insight Quiz](https://github.com/RenanBucci/mind-insight-quiz)** — projeto web em TypeScript.
+
+## Tecnologias nos meus projetos
+
+`React` · `TypeScript` · `JavaScript` · `Rust` · `Tauri` · `Java` · `HTML` · `CSS`
+
+Explore meus [repositórios](https://github.com/RenanBucci?tab=repositories) para conhecer mais projetos e acompanhar sua evolução.
